@@ -24,11 +24,11 @@ export default function Contact() {
       <p>
         LinkedIn:{" "}
         <a
-          href="https://www.linkedin.com/"
+          href="https://www.linkedin.com/in/gabriela-barbera-99781a38b/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          LinkedIn Profile
+          linkedin.com/in/gabriela-barbera
         </a>
       </p>
     </section>
